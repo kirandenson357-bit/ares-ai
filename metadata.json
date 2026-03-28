@@ -1,0 +1,5 @@
+{
+  "name": "Calorie AI",
+  "description": "AI-powered calorie and macro tracker inspired by Cal AI. Track your meals with just a photo or a quick note.",
+  "requestFramePermissions": ["camera"]
+}
